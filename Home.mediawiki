@@ -1,0 +1,17 @@
+__TOC__
+
+Some examples of timeline
+
+
+= Source: 9th International Conference of Evidence-Based Health Care =
+
+[[https://www.ebhcconference.org/files/image/key_dates.png]]
+
+= Another one =
+
+<img src="https://raw.github.com/arraytools/arduino/master/images/%E5%9B%9B%E6%B5%B7%E4%B8%80%E5%AE%B6.jpg" width="30">
+
+= Third one =
+Source: https://stackoverflow.com/questions/20695311/chronological-timeline-with-points-in-time-and-format-date 
+
+[[https://i.stack.imgur.com/Zg36C.gif]]
